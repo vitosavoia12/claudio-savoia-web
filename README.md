@@ -1,13 +1,17 @@
-# Sitio de Claudio Savoia
+# Claudio Savoia — sitio estático
 
-Sitio estático preparado para GitHub Pages. No necesita instalar ni compilar nada.
+Subir todo el contenido de esta carpeta a la raíz del repositorio de GitHub Pages. No requiere instalar dependencias ni ejecutar un servidor.
 
-## Publicarlo
+## Actualizar contenidos
 
-1. Crear un repositorio nuevo en GitHub.
-2. Subir `index.html` y la carpeta `images` a la raíz del repositorio.
-3. Ir a **Settings → Pages**.
-4. En **Build and deployment**, elegir **Deploy from a branch**.
-5. Seleccionar la rama `main`, la carpeta `/ (root)` y guardar.
+- Publicaciones, eventos y textos: editar `_source/generate.mjs`.
+- Diseño: editar `_source/styles.css`.
+- Interacción del menú: editar `_source/site.js`.
+- Fotografías publicadas: `assets/images`.
+- Para regenerar el sitio, instalar Node.js, ubicar la carpeta dentro del repositorio y ejecutar `node _source/generate.mjs` adaptando las rutas de origen si fuera necesario.
 
-GitHub mostrará la dirección pública del sitio después de unos minutos.
+## Pendientes editoriales
+
+- Confirmar el número telefónico y su autorización antes de publicarlo.
+- Aportar fotografías autorizadas de conferencias.
+- Verificar documentalmente las participaciones FOPEA 2021 e IDEA 2018/2021 antes de incorporarlas.
